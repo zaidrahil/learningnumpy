@@ -1,6 +1,16 @@
-.ipynb_checkpoints/
+# Python bytecode and caches
 __pycache__/
 *.py[cod]
+
+# Virtual environments and local secrets
 .venv/
 venv/
 .env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
